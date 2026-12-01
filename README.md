@@ -42,6 +42,7 @@
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Yuvi077/Important-DSA-Questions/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0141-linked-list-cycle](https://github.com/Yuvi077/Important-DSA-Questions/tree/master/0141-linked-list-cycle) |
+| [0146-lru-cache](https://github.com/Yuvi077/Important-DSA-Questions/tree/master/0146-lru-cache) |
 | [0387-first-unique-character-in-a-string](https://github.com/Yuvi077/Important-DSA-Questions/tree/master/0387-first-unique-character-in-a-string) |
 | [0496-next-greater-element-i](https://github.com/Yuvi077/Important-DSA-Questions/tree/master/0496-next-greater-element-i) |
 | [1331-rank-transform-of-an-array](https://github.com/Yuvi077/Important-DSA-Questions/tree/master/1331-rank-transform-of-an-array) |
@@ -146,6 +147,7 @@
 | [0021-merge-two-sorted-lists](https://github.com/Yuvi077/Important-DSA-Questions/tree/master/0021-merge-two-sorted-lists) |
 | [0092-reverse-linked-list-ii](https://github.com/Yuvi077/Important-DSA-Questions/tree/master/0092-reverse-linked-list-ii) |
 | [0141-linked-list-cycle](https://github.com/Yuvi077/Important-DSA-Questions/tree/master/0141-linked-list-cycle) |
+| [0146-lru-cache](https://github.com/Yuvi077/Important-DSA-Questions/tree/master/0146-lru-cache) |
 | [0206-reverse-linked-list](https://github.com/Yuvi077/Important-DSA-Questions/tree/master/0206-reverse-linked-list) |
 | [0234-palindrome-linked-list](https://github.com/Yuvi077/Important-DSA-Questions/tree/master/0234-palindrome-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/Yuvi077/Important-DSA-Questions/tree/master/0876-middle-of-the-linked-list) |
@@ -181,6 +183,7 @@
 ## Design
 |  |
 | ------- |
+| [0146-lru-cache](https://github.com/Yuvi077/Important-DSA-Questions/tree/master/0146-lru-cache) |
 | [0155-min-stack](https://github.com/Yuvi077/Important-DSA-Questions/tree/master/0155-min-stack) |
 ## Range Minimum/Maximum Query
 |  |
@@ -190,4 +193,8 @@
 |  |
 | ------- |
 | [2073-time-needed-to-buy-tickets](https://github.com/Yuvi077/Important-DSA-Questions/tree/master/2073-time-needed-to-buy-tickets) |
+## Doubly-Linked List
+|  |
+| ------- |
+| [0146-lru-cache](https://github.com/Yuvi077/Important-DSA-Questions/tree/master/0146-lru-cache) |
 <!---LeetCode Topics End-->
