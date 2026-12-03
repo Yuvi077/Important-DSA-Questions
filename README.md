@@ -6,6 +6,7 @@
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/Yuvi077/Important-DSA-Questions/tree/master/0001-two-sum) |
 | [0075-sort-colors](https://github.com/Yuvi077/Important-DSA-Questions/tree/master/0075-sort-colors) |
 | [0084-largest-rectangle-in-histogram](https://github.com/Yuvi077/Important-DSA-Questions/tree/master/0084-largest-rectangle-in-histogram) |
 | [0088-merge-sorted-array](https://github.com/Yuvi077/Important-DSA-Questions/tree/master/0088-merge-sorted-array) |
@@ -40,6 +41,7 @@
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/Yuvi077/Important-DSA-Questions/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Yuvi077/Important-DSA-Questions/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0141-linked-list-cycle](https://github.com/Yuvi077/Important-DSA-Questions/tree/master/0141-linked-list-cycle) |
 | [0146-lru-cache](https://github.com/Yuvi077/Important-DSA-Questions/tree/master/0146-lru-cache) |
