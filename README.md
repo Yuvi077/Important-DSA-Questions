@@ -10,6 +10,7 @@
 | [0075-sort-colors](https://github.com/Yuvi077/Important-DSA-Questions/tree/master/0075-sort-colors) |
 | [0084-largest-rectangle-in-histogram](https://github.com/Yuvi077/Important-DSA-Questions/tree/master/0084-largest-rectangle-in-histogram) |
 | [0088-merge-sorted-array](https://github.com/Yuvi077/Important-DSA-Questions/tree/master/0088-merge-sorted-array) |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/Yuvi077/Important-DSA-Questions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0162-find-peak-element](https://github.com/Yuvi077/Important-DSA-Questions/tree/master/0162-find-peak-element) |
 | [0496-next-greater-element-i](https://github.com/Yuvi077/Important-DSA-Questions/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/Yuvi077/Important-DSA-Questions/tree/master/0503-next-greater-element-ii) |
@@ -199,4 +200,8 @@
 |  |
 | ------- |
 | [0146-lru-cache](https://github.com/Yuvi077/Important-DSA-Questions/tree/master/0146-lru-cache) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/Yuvi077/Important-DSA-Questions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 <!---LeetCode Topics End-->
